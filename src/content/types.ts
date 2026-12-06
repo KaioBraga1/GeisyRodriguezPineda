@@ -25,6 +25,7 @@ export interface Dictionary {
     secondaryCta: string;
     credentials: string;
     highlight: string; // destaque (ex.: 18 anos de dedicação à medicina)
+    postgradLabel: string;
     postgrad: string[]; // pós-graduações exibidas na caixinha do retrato
     portraitAlt: string;
     scroll: string;

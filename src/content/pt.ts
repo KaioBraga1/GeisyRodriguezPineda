@@ -35,7 +35,9 @@ export const pt: Dictionary = {
       "Psiquiatria na Prática Clínica e Cirúrgica — Hospital Israelita Albert Einstein",
       "Psicanálise na Contemporaneidade — PUCRS (Pontifícia Universidade Católica do Rio Grande do Sul)",
       "Medicina de Família — UNIFESP (Universidade Federal de São Paulo)",
+      "Programação Neurolinguística (PNL) — SBPNL (Sociedade Brasileira de Programação Neurolinguística)",
     ],
+    postgradLabel: "Pós-graduação",
     portraitAlt:
       "Dra. Geisy Rodriguez Pineda, médica de família, em seu consultório.",
     scroll: "Role para conhecer",
@@ -92,6 +94,10 @@ export const pt: Dictionary = {
       {
         label: "Pós-graduação",
         value: "Psicanálise na Contemporaneidade — PUCRS (Pontifícia Universidade Católica do Rio Grande do Sul)",
+      },
+      {
+        label: "Pós-graduação",
+        value: "Programação Neurolinguística (PNL) — SBPNL (Sociedade Brasileira de Programação Neurolinguística)",
       },
     ],
     portraitAlt:

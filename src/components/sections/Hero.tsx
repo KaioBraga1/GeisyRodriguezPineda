@@ -125,7 +125,7 @@ export function Hero({ t, photo }: { t: Dictionary; photo?: string }) {
             <p className="mt-0.5 text-xs text-slate">{t.hero.credentials}</p>
             <div className="mt-2.5 border-t border-ink/10 pt-2.5">
               <p className="text-[0.6rem] font-semibold uppercase tracking-[0.16em] text-slate-soft">
-                Pós-graduação
+                {t.hero.postgradLabel}
               </p>
               <ul className="mt-1.5 space-y-1.5">
                 {t.hero.postgrad.map((pg) => (
